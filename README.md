@@ -1,5 +1,6 @@
-Here is a flexible, professional `README.md` that frames your project as a serious intersection of Computer Science and Analytic Philosophy. It sets the groundwork for both the CLI and a future GUI.
 
+# WIP (On Hold for now, more complex to do it well then initially asssumed)
+ 
 ---
 
 # Coherence: The Worldview Consistency Engine
